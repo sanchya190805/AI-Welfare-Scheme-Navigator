@@ -1,0 +1,23 @@
+{
+  "indexed_at_utc": "2026-12-15T18:05:47.699148+00:00",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunk_size": 800,
+  "chunk_overlap": 120,
+  "documents_count": 7,
+  "unique_sources_count": 7,
+  "sources": [
+    "ayushman_bharat.txt",
+    "national_scholarship.txt",
+    "old_age_pension.txt",
+    "pm_awas_yojana.txt",
+    "pm_kisan.txt",
+    "sukanya_samriddhi.txt",
+    "widow_pension.txt"
+  ],
+  "formats": {
+    "TXT": 7
+  },
+  "chunks_count": 15,
+  "avg_chunk_chars": 586.3,
+  "warnings": []
+}

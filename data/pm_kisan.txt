@@ -1,0 +1,7 @@
+PM-KISAN (Pradhan Mantri Kisan Samman Nidhi) - Sample summary. Replace with official guidelines PDF from pmkisan.gov.in.
+Benefits: Income support of Rs 6,000 per year paid in three equal instalments of Rs 2,000 directly to the bank account (DBT) of eligible farmer families.
+Eligibility: All landholding farmer families with cultivable land in their names, as per state land records.
+Exclusions: Institutional landholders; families where a member is or was a constitutional post holder, minister, MP, MLA or mayor; serving or retired government employees (except Group D/MTS); pensioners with monthly pension of Rs 10,000 or more; persons who paid income tax in the last assessment year; registered professionals such as doctors, engineers, lawyers, chartered accountants and architects.
+Documents Required: Aadhaar card, bank account details/passbook, land ownership records, mobile number. e-KYC is mandatory.
+Application Process: 1. Visit pmkisan.gov.in and choose "New Farmer Registration". 2. Enter Aadhaar and state details. 3. Fill personal, bank and land details. 4. Submit; the state/district verifies land records. Farmers can also apply through Common Service Centres (CSC) or the local Patwari/agriculture officer.
+Official source: https://pmkisan.gov.in

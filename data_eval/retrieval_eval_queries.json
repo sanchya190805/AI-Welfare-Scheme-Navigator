@@ -1,0 +1,90 @@
+{
+  "dataset_name": "WelfareIQ Manually Verified Retrieval Evaluation Set",
+  "note": "Manually curated and verified against the 7 source documents in data/. Separate from production scheme documents.",
+  "queries": [
+    {
+      "query_id": "Q01",
+      "query": "What is the annual cash support and instalment schedule for farmers under PM-KISAN?",
+      "category": "Factual / Benefit",
+      "relevant_sources": ["pm_kisan.txt"]
+    },
+    {
+      "query_id": "Q02",
+      "query": "Which professionals and pensioners are excluded from PM-KISAN eligibility?",
+      "category": "Exclusions / Exact Terms",
+      "relevant_sources": ["pm_kisan.txt"]
+    },
+    {
+      "query_id": "Q03",
+      "query": "Are senior citizens aged 70 years and above eligible for Ayushman Bharat irrespective of income?",
+      "category": "Age Rule / Exact Terms",
+      "relevant_sources": ["ayushman_bharat.txt"]
+    },
+    {
+      "query_id": "Q04",
+      "query": "What is the SECC 2011 health cover amount and pre-hospitalisation coverage?",
+      "category": "Acronym / Benefit",
+      "relevant_sources": ["ayushman_bharat.txt"]
+    },
+    {
+      "query_id": "Q05",
+      "query": "What are the EWS, LIG, and MIG income categories for urban housing assistance?",
+      "category": "Income Brackets",
+      "relevant_sources": ["pm_awas_yojana.txt"]
+    },
+    {
+      "query_id": "Q06",
+      "query": "How much financial grant is provided in hilly areas under PMAY-Gramin Awaas+?",
+      "category": "Exact Terms / Housing",
+      "relevant_sources": ["pm_awas_yojana.txt"]
+    },
+    {
+      "query_id": "Q07",
+      "query": "What is the maximum age of a girl child to open a Sukanya Samriddhi account and maturity period?",
+      "category": "Age Rule / Savings",
+      "relevant_sources": ["sukanya_samriddhi.txt"]
+    },
+    {
+      "query_id": "Q08",
+      "query": "Is Section 80C tax exemption and partial withdrawal at age 18 available for girl child savings?",
+      "category": "Exact Terms / Tax",
+      "relevant_sources": ["sukanya_samriddhi.txt"]
+    },
+    {
+      "query_id": "Q09",
+      "query": "What percentile and family income limit are required for the Central Sector Scholarship?",
+      "category": "Education / Income",
+      "relevant_sources": ["national_scholarship.txt"]
+    },
+    {
+      "query_id": "Q10",
+      "query": "How do students complete One Time Registration with Aadhaar on scholarships.gov.in?",
+      "category": "Application Process",
+      "relevant_sources": ["national_scholarship.txt"]
+    },
+    {
+      "query_id": "Q11",
+      "query": "What monthly central pension does a BPL widow aged 40 to 79 receive under IGNWPS?",
+      "category": "Pension / Eligibility",
+      "relevant_sources": ["widow_pension.txt"]
+    },
+    {
+      "query_id": "Q12",
+      "query": "What happens to a widow pension beneficiary when she reaches age 80 under NSAP?",
+      "category": "Multi-Document / Transition",
+      "relevant_sources": ["widow_pension.txt", "old_age_pension.txt"]
+    },
+    {
+      "query_id": "Q13",
+      "query": "What is the IGNOAPS monthly pension for senior citizens aged 60 to 79 versus 80 and above?",
+      "category": "Pension / Age Tiers",
+      "relevant_sources": ["old_age_pension.txt"]
+    },
+    {
+      "query_id": "Q14",
+      "query": "Which NSAP pension schemes require a Below Poverty Line BPL household card?",
+      "category": "Multi-Document / BPL",
+      "relevant_sources": ["widow_pension.txt", "old_age_pension.txt"]
+    }
+  ]
+}

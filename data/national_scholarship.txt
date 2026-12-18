@@ -1,0 +1,8 @@
+National Scholarship Portal (NSP) - Sample summary. Replace with official scheme guidelines from scholarships.gov.in.
+About: Single online platform for central and state government scholarships for students from Class 1 to post-graduation and PhD.
+Major schemes: Pre-Matric and Post-Matric Scholarships for SC, ST, OBC and Minority students; Central Sector Scheme of Scholarships for College and University Students; National Means-cum-Merit Scholarship (NMMSS); Scholarships for students with disabilities.
+Eligibility (typical): Indian student enrolled in a recognised institution. Income limits vary by scheme - for example, Post-Matric Scholarship for SC students: family income up to Rs 2.5 lakh per year; Central Sector Scheme: above 80th percentile in Class 12 and family income up to Rs 4.5 lakh per year.
+Documents Required: Aadhaar, income certificate, caste/community certificate, previous year marksheet, fee receipt, bonafide student certificate, bank account in the student name (Aadhaar seeded).
+Application Process: 1. Register on scholarships.gov.in (One Time Registration with Aadhaar). 2. Log in and fill the application for the eligible scheme. 3. Upload documents. 4. Institute and district/state nodal officers verify. 5. Amount credited via DBT.
+States like Haryana and Punjab also run their own post-matric scholarship portals.
+Official source: https://scholarships.gov.in

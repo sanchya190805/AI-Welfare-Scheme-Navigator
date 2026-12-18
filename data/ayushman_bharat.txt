@@ -1,0 +1,6 @@
+Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB PM-JAY) - Sample summary. Replace with official PDF from pmjay.gov.in.
+Benefits: Health cover of up to Rs 5 lakh per family per year for secondary and tertiary care hospitalisation at empanelled public and private hospitals. Cashless and paperless treatment. Covers 3 days pre-hospitalisation and 15 days post-hospitalisation expenses. No cap on family size or age.
+Eligibility: Poor and vulnerable families identified through SECC 2011 deprivation and occupational criteria (rural and urban), and families covered under state extensions. Since 2024, all senior citizens aged 70 years and above are eligible irrespective of income (Ayushman Vay Vandana card).
+Documents Required: Aadhaar card, ration card or family ID, mobile number.
+Application Process: 1. Check eligibility on beneficiary.nha.gov.in or call 14555. 2. Visit a CSC or empanelled hospital (Ayushman Mitra). 3. Complete Aadhaar-based e-KYC. 4. Receive the Ayushman Card and use it at any empanelled hospital.
+Official source: https://pmjay.gov.in
